@@ -1,0 +1,25 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor temporary files
+*.swp
+*.swo
+*~
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+
+# Project-local output directories; engine rules will follow engine selection
+/build/
+/builds/
+/dist/
+/logs/
+/tmp/
+/temp/
+/local-saves/
